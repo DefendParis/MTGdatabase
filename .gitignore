@@ -1,0 +1,12 @@
+# Build artifacts
+target/
+*.jar
+
+# IDE Settings
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Local environment
+.env
